@@ -1,0 +1,44 @@
+/* ==========================================================================
+   HeyTap Responsive & Print Rules
+   ========================================================================== */
+
+@media (min-width: 640px) {
+  .flight-main {
+    grid-template-columns: 1.2fr 2fr 0.9fr;
+  }
+
+  .search-fields-row {
+    grid-template-columns: 1fr auto 1fr 1fr 1fr 1.2fr;
+  }
+}
+
+@media (min-width: 900px) {
+  .search-layout {
+    grid-template-columns: 270px 1fr;
+    align-items: start;
+  }
+
+  .checkout-grid {
+    grid-template-columns: 1.55fr 1fr;
+    align-items: start;
+  }
+}
+
+@media print {
+  .site-header,
+  .category-strip,
+  .site-footer,
+  .toast-container,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background-color: var(--color-pure-white);
+  }
+
+  .card {
+    box-shadow: none;
+    border-color: var(--color-border-default);
+  }
+}

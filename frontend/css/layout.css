@@ -1,0 +1,95 @@
+/* ==========================================================================
+   HeyTap Layout Styles
+   ========================================================================== */
+
+.site-header {
+  background-color: var(--color-pure-white);
+  border-bottom: 1px solid var(--color-border-subtle);
+  position: sticky;
+  top: 0;
+  z-index: var(--z-sticky);
+  box-shadow: var(--shadow-sm);
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--space-3) var(--space-4);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.category-strip {
+  background-color: var(--color-pure-white);
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.category-strip-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--space-2) var(--space-4);
+  display: flex;
+  gap: var(--space-2);
+  overflow-x: auto;
+}
+
+.hero-band {
+  background-color: var(--color-soft-ivory);
+  border-bottom: 1px solid var(--color-border-subtle);
+  padding: var(--space-8) var(--space-4);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4);
+}
+
+.view-panel[hidden] {
+  display: none;
+}
+
+.search-fields-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-3);
+  align-items: end;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: var(--space-4);
+}
+
+.search-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  margin-top: var(--space-6);
+}
+
+.checkout-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+.offers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--space-4);
+  margin-top: var(--space-6);
+}
+
+.site-footer {
+  background-color: var(--color-light-grey);
+  border-top: 1px solid var(--color-border-subtle);
+  padding: var(--space-6) var(--space-4);
+  margin-top: var(--space-8);
+  font-size: var(--font-size-body-sm);
+  color: var(--color-muted-grey);
+}
